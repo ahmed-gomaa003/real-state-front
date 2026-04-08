@@ -1,0 +1,45 @@
+nav {
+    
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+  a{
+    transition: all .4s ease;
+    &:hover{
+        scale: 1.05;
+    }
+  }
+  .left {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 3;
+    gap: 50px;
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      img {
+        width: 28px;
+      }
+    }
+  }
+  .right {
+    display: flex;
+    flex: 2;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    background-color: #fcf5f3;
+    height: 100%;
+    a {
+      padding: 12px 24px;
+      margin: 20px;
+    }
+    .register {
+      background-color: #fece51;
+    }
+  }
+}

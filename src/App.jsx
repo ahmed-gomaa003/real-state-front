@@ -1,7 +1,11 @@
+import "./layout.scss";
+import "./index.scss";
+import Navbar from "./components/navbar/Navbar";
+
 function App() {
-  return (
-    <div>Hello World</div>
-  )
+  return <div className="layout">
+    <Navbar/>
+  </div>;
 }
 
-export default App
+export default App;
